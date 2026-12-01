@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/orgs/ai-workforce-curriculum/repositories)
-[![Repositories: 10](https://img.shields.io/badge/repositories-10-blue.svg)](https://github.com/orgs/ai-workforce-curriculum/repositories)
+[![Repositories: 16](https://img.shields.io/badge/repositories-16-blue.svg)](https://github.com/orgs/ai-workforce-curriculum/repositories)
 
 🌐 **Website:** [ai-workforce-curriculum.github.io](https://ai-workforce-curriculum.github.io/) · part of the [AI Career Curriculum](https://ai-curriculum-project.github.io/) · 📊 [Completeness matrix](https://github.com/ai-workforce-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md)
 
@@ -20,8 +20,8 @@ This org covers **AI in everyday professional work**: *working alongside* the mo
 
 **At a glance:**
 
-- 🏢 **10 curriculum repositories** (5 learning + 5 solutions)
-- 📚 **5 role tracks**
+- 🏢 **16 curriculum repositories** (8 learning + 8 solutions)
+- 📚 **8 role tracks**
 - 🧭 **Judgment over tooling:** delegation, briefing, verification, and accountability, the skills that outlast any one tool
 - 🛠️ Hands-on with real coding agents, assistants, and analysis tools, with every exercise graded on the quality of the *result*
 
@@ -46,12 +46,15 @@ One of 6 sibling orgs in the **AI Career Curriculum ecosystem**, organized by wh
 |------|-------|--------------|
 | **AI-Assisted Software Engineer** | Delegating to coding agents, writing specs & context, reviewing AI-written code, testing as verification, repo harnesses | [📘 Learning](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-solutions) |
 | **AI-Augmented Data Analyst** | AI-assisted analysis & SQL, checking generated numbers, notebook agents, reproducibility, communicating uncertainty | [📘 Learning](https://github.com/ai-workforce-curriculum/ai-augmented-analyst-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/ai-augmented-analyst-solutions) |
+| **AI Workflow Specialist** | Finding workflows that are worth automating, Building in no-code and low-code AI platforms, Prompts inside workflows, Running the automation like a pr | [📘 Learning](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-solutions) |
 
 ### 🔵 Product & Delivery (L30)
 
 | Role | Focus | Repositories |
 |------|-------|--------------|
+| **AI-Augmented Consultant** | AI use-case discovery with clients, Consulting production with AI co-pilots, Advising clients on AI adoption, Delivering engagements and growing the p | [📘 Learning](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-solutions) |
 | **AI-Augmented Product Manager** | AI in discovery & specs, prototyping with agents, judging AI output quality, PRDs as context, shipping faster safely | [📘 Learning](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-solutions) |
+| **Prompt Engineer** | Prompts as product surfaces, Evaluation and regression discipline for prompt work, Designing agent and multi-step behavior, Partnering with domain SME | [📘 Learning](https://github.com/ai-workforce-curriculum/prompt-engineer-learning) · [✅ Solutions](https://github.com/ai-workforce-curriculum/prompt-engineer-solutions) |
 
 ### ⭐ Leadership (L40+)
 
