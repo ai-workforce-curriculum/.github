@@ -1,20 +1,20 @@
 # Completeness Matrix: AI Workforce Curriculum
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 67%** across 8 role tracks · 79/80 modules complete · 114/372 exercises solved
+**Overall: 82%** across 8 role tracks · 79/80 modules complete · 233/372 exercises solved
 
 | Role | Level | Modules | Learning | Solutions | Overall | Status |
 |---|---|---|---|---|---|---|
-| [AI-Assisted Software Engineer](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L20 | 8/8 | 100% | 7% | `█████░░░░░` 54% | In progress |
+| [AI-Assisted Software Engineer](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L20 | 8/8 | 100% | 100% | `██████████` 100% | Complete |
 | [AI-Augmented Data Analyst](https://github.com/ai-workforce-curriculum/ai-augmented-analyst-learning/blob/main/COMPLETENESS_MATRIX.md) | L20 | 1/1 | 100% | 100% | `██████████` 100% | Complete |
-| [AI Workflow Specialist](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning/blob/main/COMPLETENESS_MATRIX.md) | L25 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
-| [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
-| [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 10/11 | 91% | 0% | `█████░░░░░` 45% | In progress |
-| [Prompt Engineer](https://github.com/ai-workforce-curriculum/prompt-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
+| [AI Workflow Specialist](https://github.com/ai-workforce-curriculum/ai-workflow-specialist-learning/blob/main/COMPLETENESS_MATRIX.md) | L25 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
+| [AI-Augmented Consultant](https://github.com/ai-workforce-curriculum/ai-augmented-consultant-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 15% | `██████░░░░` 58% | In progress |
+| [AI-Augmented Product Manager](https://github.com/ai-workforce-curriculum/ai-augmented-product-manager-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 10/11 | 91% | 10% | `█████░░░░░` 51% | In progress |
+| [Prompt Engineer](https://github.com/ai-workforce-curriculum/prompt-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 17% | `██████░░░░` 58% | In progress |
 | [AI-Augmented Team Manager](https://github.com/ai-workforce-curriculum/ai-augmented-team-manager-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 83% | `█████████░` 92% | In progress |
-| [AI Enablement Lead](https://github.com/ai-workforce-curriculum/ai-enablement-lead-learning/blob/main/COMPLETENESS_MATRIX.md) | L45 | 12/12 | 100% | 92% | `██████████` 96% | In progress |
-| **Total** | | **79/80** | | | **67%** | |
+| [AI Enablement Lead](https://github.com/ai-workforce-curriculum/ai-enablement-lead-learning/blob/main/COMPLETENESS_MATRIX.md) | L45 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
+| **Total** | | **79/80** | | | **82%** | |
 
 ## How this is calculated
 
